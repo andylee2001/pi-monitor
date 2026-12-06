@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RaspberryPi 服務監控</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>RaspberryPi 服務監控</h1>
+  <p>個人使用的家用伺服器監控工具，在服務異常時寄 Email 通知擁有者本人。</p>
+  <nav><a href="./">簡介</a><a href="privacy.html">隱私權政策</a></nav>
+</header>
+<main>
+  <h2>這是什麼</h2>
+  <p>這是一個在個人 Raspberry Pi 上執行的監控程式。它會定期檢查這台主機上的服務狀態、磁碟用量與溫度，當發生異常（例如服務停止、磁碟將滿）時，寄一封通知信到擁有者自己的信箱。</p>
+  <p class="en">A personal monitoring tool running on the owner's own Raspberry Pi. It checks local service status, disk usage and temperature, and emails the owner when something goes wrong.</p>
+
+  <h2>為什麼需要 Google 帳戶登入</h2>
+  <p>程式透過 Gmail API 以擁有者的 Gmail 帳戶寄出通知信。登入時只要求一項權限：</p>
+  <ul>
+    <li><b>傳送電子郵件</b>（<code>gmail.send</code>）：只能寄信，無法讀取、搜尋、修改或刪除任何信件。</li>
+  </ul>
+  <p class="en">Google sign-in is used only to send notification emails from the owner's Gmail account via the Gmail API, with the send-only scope <code>gmail.send</code>. The app cannot read, modify or delete any mail.</p>
+
+  <h2>誰可以使用</h2>
+  <p>這個應用程式僅供擁有者本人使用，沒有對外提供服務，也不開放其他人註冊或登入。</p>
+  <p class="en">This app is for the owner's personal use only and is not offered to the public.</p>
+
+  <footer>維護者：<a href="https://github.com/andylee2001">github.com/andylee2001</a> · <a href="privacy.html">隱私權政策 Privacy Policy</a></footer>
+</main>
+</body>
+</html>

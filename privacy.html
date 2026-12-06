@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隱私權政策 · RaspberryPi 服務監控</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>隱私權政策</h1>
+  <p>RaspberryPi 服務監控 · 最後更新：2026 年 12 月 6 日</p>
+  <nav><a href="./">簡介</a><a href="privacy.html">隱私權政策</a></nav>
+</header>
+<main>
+  <h2>適用範圍</h2>
+  <p>本政策說明「RaspberryPi 服務監控」（以下稱本程式）如何處理 Google 帳戶資料。本程式是擁有者自行在個人 Raspberry Pi 上執行的監控工具，僅供擁有者本人使用。</p>
+
+  <h2>取得的 Google 資料與權限</h2>
+  <ul>
+    <li><b>傳送電子郵件</b>（<code>https://www.googleapis.com/auth/gmail.send</code>）：用來寄出監控通知信。本程式無法讀取、搜尋、修改或刪除任何信件。</li>
+    <li><b>電子郵件地址</b>（<code>openid</code>、<code>email</code>）：僅在登入時用來確認寄件帳戶。</li>
+  </ul>
+
+  <h2>資料如何使用</h2>
+  <p>本程式只用上述權限寄出主機狀態通知（例如服務停止、磁碟將滿），收件人為擁有者自己設定的信箱。信件內容只包含該主機的狀態資訊。</p>
+
+  <h2>資料儲存與分享</h2>
+  <ul>
+    <li>登入後取得的授權權杖只儲存在擁有者自己的 Raspberry Pi 上，檔案權限僅限擁有者讀取。</li>
+    <li>本程式不會將任何 Google 使用者資料傳送給第三方，不出售、不分享，也不用於廣告或任何寄送通知以外的用途。</li>
+    <li>本程式沒有任何外部伺服器或資料庫，不收集其他人的資料。</li>
+  </ul>
+
+  <h2>Google API 服務使用者資料政策</h2>
+  <p>本程式對 Google API 所取得資料的使用與傳輸，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定。</p>
+
+  <h2>撤銷授權</h2>
+  <p>可隨時到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權頁面</a>移除本程式，撤銷後本程式即無法再寄信。</p>
+
+  <h2>聯絡方式</h2>
+  <p>如有疑問，請透過 GitHub 聯絡維護者：<a href="https://github.com/andylee2001">github.com/andylee2001</a>。</p>
+
+  <h2 class="en">English summary</h2>
+  <p class="en">This personal tool uses Google sign-in only to send status notification emails from the owner's Gmail account (scope <code>gmail.send</code>; it cannot read mail). The OAuth token is stored only on the owner's own Raspberry Pi. No Google user data is shared with, sold to, or transferred to any third party, and it is used for no purpose other than sending these notifications. Use of data received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time at myaccount.google.com/permissions.</p>
+
+  <footer><a href="./">← 回簡介</a></footer>
+</main>
+</body>
+</html>
